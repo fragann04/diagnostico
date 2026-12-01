@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Diagnóstico de números para pymes y autónomos: descubre cuánto gana de verdad tu negocio.">
+<title>Diagnóstico de números</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@400;500;600&display=swap">
+<style>
+/* Layout: una sola columna estrecha, como una hoja de informe; la cifra en dorado es el único acento */
+:root{
+  --crema:#F2EDE1; --papel:#FBF8F1; --verde:#0E3B2E; --verde2:#164d3c;
+  --dorado:#8B6420; --dorado-claro:#d9c08f; --texto:#1f2a25; --suave:#5a6560; --linea:#ddd4c0;
+  --display:"Playfair Display", Georgia, "Times New Roman", serif;
+  --body:"Montserrat", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --crema:#0f2a21; --papel:#143428; --verde:#F2EDE1; --verde2:#d9e5dd;
+  --dorado:#d9c08f; --dorado-claro:#8B6420; --texto:#ece6d8; --suave:#b5bcb4; --linea:#2c4a3e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --crema:#0f2a21; --papel:#143428; --verde:#F2EDE1; --verde2:#d9e5dd;
+  --dorado:#d9c08f; --dorado-claro:#8B6420; --texto:#ece6d8; --suave:#b5bcb4; --linea:#2c4a3e; color-scheme:dark}
+body{background:var(--crema);color:var(--texto);font-family:var(--body);font-size:17px;line-height:1.6}
+.wrap{max-width:640px;margin:0 auto;padding-block:48px 64px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:44px}
+.marca{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dorado);font-weight:600}
+h1{font-family:var(--display);color:var(--verde);font-size:clamp(34px,7vw,48px);line-height:1.12;margin:10px 0 16px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--dorado)}
+h2{font-family:var(--display);color:var(--verde);font-size:26px;margin:0 0 14px;text-wrap:balance}
+p{margin:0}
+.lead{font-size:19px;color:var(--suave);max-width:34em}
+.btn{display:inline-block;background:var(--verde);color:var(--crema);text-decoration:none;font-weight:600;
+  padding:15px 26px;border-radius:999px;margin-top:24px}
+.btn:focus-visible{outline:3px solid var(--dorado);outline-offset:3px}
+.oferta{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:28px}
+.oferta ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.oferta li{padding-left:26px;position:relative}
+.oferta li::before{content:"";position:absolute;left:4px;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--dorado)}
+.precio{margin-top:22px;padding-top:18px;border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.precio strong{font-family:var(--display);font-size:30px;color:var(--dorado)}
+.precio span{color:var(--suave);font-size:15px}
+ol.pasos{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px;counter-reset:p}
+ol.pasos li{counter-increment:p;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+ol.pasos li::before{content:counter(p);font-family:var(--display);font-size:22px;color:var(--dorado);border:1px solid var(--dorado-claro);border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+.para{display:flex;flex-wrap:wrap;gap:8px}
+.para span{border:1px solid var(--linea);border-radius:999px;padding:6px 14px;font-size:15px;background:var(--papel)}
+details{border-bottom:1px solid var(--linea);padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--verde)}
+details p{margin-top:8px;color:var(--suave)}
+.final{text-align:left}
+.btns{display:flex;flex-wrap:wrap;gap:0 12px}
+.btn2{background:transparent;color:var(--verde);border:1.5px solid var(--verde)}
+.contacto{font-size:14px;color:var(--suave);margin-top:12px}
+footer{font-size:13px;color:var(--suave)}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+
+<main class="wrap">
+  <header>
+    <div class="marca">¿Cuánto gana? · by Norelys</div>
+    <h1>Descubre cuánto gana <em>de verdad</em> tu negocio</h1>
+    <p class="lead">Facturar mucho no es ganar. Miro tus números y te digo dónde se te va el dinero y qué puedes mejorar.</p>
+    <a class="btn" href="https://wa.me/34637879362?text=DIAGN%C3%93STICO" target="_blank" rel="noopener">Escríbeme «DIAGNÓSTICO» por WhatsApp</a>
+  </header>
+
+  <section class="oferta" aria-labelledby="t-oferta">
+    <h2 id="t-oferta">Diagnóstico de números</h2>
+    <p>Un informe claro, de 3 o 4 páginas, sobre tu negocio:</p>
+    <ul>
+      <li>El margen real de lo que vendes: qué te deja dinero y qué no.</li>
+      <li>3 fugas de dinero que puedes cerrar ya.</li>
+      <li>3 tareas que podrías automatizar para ganar tiempo.</li>
+    </ul>
+    <div class="precio">
+      <strong>Gratis</strong>
+      <span>para las 5 primeras personas, a cambio de tu opinión. Después, 190 €.</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-para">
+    <h2 id="t-para">Para quién es</h2>
+    <div class="para"><span>Autónomos</span><span>Pymes</span><span>Tiendas y comercios</span><span>Bares y restaurantes</span><span>Peluquerías y servicios</span></div>
+  </section>
+
+  <section aria-labelledby="t-como">
+    <h2 id="t-como">Cómo funciona</h2>
+    <ol class="pasos">
+      <li><p><strong>Me escribes.</strong> Me cuentas qué negocio tienes y qué te preocupa.</p></li>
+      <li><p><strong>Me mandas tus números.</strong> Ventas, gastos y precios; te digo exactamente qué necesito.</p></li>
+      <li><p><strong>Te entrego el informe en 7 días</strong> y lo repasamos juntas en una llamada corta.</p></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="t-quien">
+    <h2 id="t-quien">Quién soy</h2>
+    <p>Soy Norelys. Llevo más de 25 años trabajando con números de empresas de sectores muy distintos. En mis vídeos cuento cuánto gana un negocio; aquí te ayudo a mirar el tuyo.</p>
+  </section>
+
+  <section aria-labelledby="t-faq">
+    <h2 id="t-faq">Preguntas frecuentes</h2>
+    <details><summary>¿Mis números quedan en privado?</summary><p>Sí. Solo los veo yo y solo los uso para tu informe.</p></details>
+    <details><summary>¿Necesito tener la contabilidad al día?</summary><p>No. Con tus ventas, tus gastos principales y tus precios es suficiente para empezar.</p></details>
+    <details><summary>¿Y si mi negocio es muy pequeño?</summary><p>Mejor todavía: en un negocio pequeño, cada fuga se nota más.</p></details>
+  </section>
+
+  <section class="final">
+    <h2>¿Empezamos?</h2>
+    <p>Escríbeme la palabra <strong>DIAGNÓSTICO</strong> por mensaje y te explico los siguientes pasos.</p>
+    <div class="btns"><a class="btn" href="https://wa.me/34637879362?text=DIAGN%C3%93STICO" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <a class="btn btn2" href="https://ig.me/m/cuantogana" target="_blank" rel="noopener">Escribir por Instagram</a></div>
+    <p class="contacto">WhatsApp: +34 637 87 93 62 · Instagram: @cuantogana</p>
+  </section>
+
+  <footer>¿Cuánto gana? · la idea y sus números, by Norelys</footer>
+</main>
+
+</body>
+</html>
